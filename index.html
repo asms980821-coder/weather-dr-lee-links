@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0A1F44">
+<meta name="description" content="날씨박사 이박사 공식 채널 링크. 내일의 날씨와 복장, 보습템 처방을 만나보세요.">
+<title>날씨박사 이박사 | WEATHER DATABASE</title>
+<link rel="canonical" href="https://asms980821-coder.github.io/weather-dr-lee-links/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="날씨박사 이박사">
+<meta property="og:title" content="☀️ 날씨박사 이박사 ☔ | 공식 채널 링크">
+<meta property="og:description" content="틀리면 치킨 이벤트 · 팔로워만 (서울 기준) — YouTube · Instagram · TikTok 바로가기">
+<meta property="og:url" content="https://asms980821-coder.github.io/weather-dr-lee-links/">
+<meta property="og:image" content="https://asms980821-coder.github.io/weather-dr-lee-links/og-preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="☀️ 날씨박사 이박사 ☔ | 공식 채널 링크">
+<meta name="twitter:description" content="틀리면 치킨 이벤트 · 팔로워만 (서울 기준) — YouTube · Instagram · TikTok 바로가기">
+<meta name="twitter:image" content="https://asms980821-coder.github.io/weather-dr-lee-links/og-preview.png">
+<link rel="icon" type="image/png" href="./favicon.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<style>
+:root {
+  --blue: #A8D8FF;
+  --navy: #0A1F44;
+  --card: #132E56;
+  --yellow: #FFD400;
+  --white: #F4F9FF;
+  --muted: #7896B8;
+  --line: rgba(168,216,255,.2);
+}
+* { box-sizing: border-box; }
+html { min-height: 100%; background: var(--navy); }
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 28px 18px 36px;
+  color: var(--white);
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(67,145,204,.24), transparent 48%),
+    repeating-linear-gradient(0deg, rgba(168,216,255,.045) 0 1px, transparent 1px 32px),
+    repeating-linear-gradient(90deg, rgba(168,216,255,.045) 0 1px, transparent 1px 32px),
+    var(--navy);
+}
+a { color: inherit; text-decoration: none; }
+.page { width: 100%; max-width: 430px; margin: 0 auto; position: relative; }
+/* HUD crosshair coordinates (concept: 작은 십자 좌표 표시) */
+.page::before, .page::after {
+  content: "+";
+  position: absolute;
+  color: rgba(168,216,255,.38);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+}
+.page::before { top: -12px; right: 2px; }
+.page::after { bottom: -14px; left: 2px; }
+.topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--blue);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+  margin: 0 2px 24px;
+}
+.status { display: flex; align-items: center; gap: 6px; }
+.status-dot {
+  width: 7px;
+  height: 7px;
+  background: var(--yellow);
+  border-radius: 50%;
+  box-shadow: 0 0 9px var(--yellow);
+}
+.profile { text-align: center; padding: 14px 10px 25px; }
+.avatar-frame {
+  width: 124px;
+  height: 124px;
+  margin: 0 auto 19px;
+  padding: 5px;
+  border-radius: 50%;
+  border: 2px solid var(--blue);
+  background: rgba(168,216,255,.12);
+  box-shadow: 0 0 0 5px rgba(168,216,255,.08), 0 0 28px rgba(168,216,255,.16);
+}
+.avatar {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  background: var(--card);
+}
+.profile h1 {
+  margin: 0;
+  font-size: 27px;
+  font-weight: 900;
+  letter-spacing: -1.3px;
+  line-height: 1.35;
+}
+.handle { margin-top: 7px; color: var(--blue); font-size: 13px; font-weight: 700; letter-spacing: 1px; }
+.tagline {
+  margin: 16px auto 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 13px;
+  color: var(--navy);
+  background: var(--yellow);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 900;
+}
+.subline { color: var(--muted); font-size: 11px; margin-top: 12px; letter-spacing: .3px; }
+.section-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: var(--blue);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin: 4px 2px 11px;
+}
+.channel-list { display: grid; gap: 11px; }
+.channel {
+  min-height: 67px;
+  padding: 0 17px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid rgba(168,216,255,.22);
+  border-radius: 13px;
+  background: var(--white);
+  color: var(--navy);
+  box-shadow: 0 5px 0 rgba(0,0,0,.16);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.channel:hover { transform: translateY(-2px); box-shadow: 0 7px 0 rgba(0,0,0,.2); }
+.channel:active { transform: translateY(2px); box-shadow: 0 3px 0 rgba(0,0,0,.16); }
+.channel:focus-visible, .footer-link:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
+.brand-icon {
+  width: 37px;
+  height: 37px;
+  flex: 0 0 37px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  color: white;
+}
+.youtube-icon { background: #FF0033; }
+.instagram-icon { background: linear-gradient(135deg, #7651D8, #D74691, #F5A13B); }
+.tiktok-icon { background: #111827; }
+.brand-icon svg { width: 22px; height: 22px; display: block; }
+.channel-copy { flex: 1; min-width: 0; }
+.channel-name { display: block; font-size: 16px; font-weight: 900; letter-spacing: -.3px; }
+.channel-id { display: block; margin-top: 3px; color: #64758D; font-size: 11px; font-weight: 600; }
+.arrow { color: #68819B; font-size: 21px; font-weight: 500; }
+.info-card {
+  margin-top: 25px;
+  padding: 17px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(19,46,86,.76);
+}
+.info-title { color: var(--yellow); font-size: 12px; font-weight: 900; letter-spacing: .3px; }
+.info-card p { margin: 8px 0 0; color: #C5D8EB; font-size: 12px; line-height: 1.7; word-break: keep-all; }
+.footer-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  padding: 15px 16px;
+  border: 1px dashed rgba(168,216,255,.35);
+  border-radius: 10px;
+  color: var(--white);
+  background: rgba(19,46,86,.42);
+  font-size: 13px;
+  font-weight: 800;
+}
+.coming { color: var(--muted); font-size: 10px; font-weight: 700; }
+.footer {
+  margin-top: 26px;
+  padding-top: 17px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.8;
+  letter-spacing: .6px;
+}
+.footer strong { color: var(--blue); }
+.coordinates { margin-top: 10px; font-size: 9px; opacity: .65; }
+@media (min-width: 600px) {
+  body { display: flex; align-items: center; padding-top: 42px; padding-bottom: 42px; }
+  .page { padding: 25px 24px; border: 1px solid rgba(168,216,255,.12); border-radius: 20px; background: rgba(10,31,68,.55); box-shadow: 0 20px 70px rgba(0,0,0,.22); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="topline">
+    <span class="status">
+      <span class="status-dot" aria-hidden="true"></span>
+      WEATHER DATABASE
+    </span>
+    <span>NO.099 / LV.99</span>
+  </div>
+  <header class="profile">
+    <div class="avatar-frame">
+      <img class="avatar" src="./avatar.png" alt="날씨박사 이박사의 프로필 사진" width="108" height="108">
+    </div>
+    <h1>☀️ 날씨박사 이박사 ☔</h1>
+    <div class="handle">@2_ss_1log</div>
+    <div class="tagline">
+      <span aria-hidden="true">⚡</span> 틀리면 치킨 이벤트 · 팔로워만
+    </div>
+    <p class="subline">서울 기준 · 내일 날씨부터 복장과 보습템까지</p>
+  </header>
+  <section aria-labelledby="channel-heading">
+    <div class="section-label">
+      <span id="channel-heading">CHANNEL ACCESS</span>
+      <span>SELECT YOUR CHANNEL ↘</span>
+    </div>
+    <nav class="channel-list" aria-label="공식 채널 링크">
+      <a class="channel" href="https://www.youtube.com/@2_ss_1log" target="_blank" rel="noopener noreferrer" aria-label="YouTube 날씨박사 이박사 채널 바로가기">
+        <span class="brand-icon youtube-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+        </span>
+        <span class="channel-copy">
+          <span class="channel-name">YouTube 바로가기</span>
+          <span class="channel-id">날씨박사 이박사 · @2_ss_1log</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="channel" href="https://www.instagram.com/2_ss_1log/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @2_ss_1log 바로가기">
+        <span class="brand-icon instagram-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/></svg>
+        </span>
+        <span class="channel-copy">
+          <span class="channel-name">Instagram (@2_ss_1log)</span>
+          <span class="channel-id">릴스 · 일상 · 이벤트 공지</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="channel" href="https://www.tiktok.com/@2_ss_1log" target="_blank" rel="noopener noreferrer" aria-label="TikTok @2_ss_1log 바로가기">
+        <span class="brand-icon tiktok-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.3a5.6 5.6 0 0 1-3.5-1.2V15a5.8 5.8 0 1 1-5-5.7v3.2a2.6 2.6 0 1 0 1.8 2.5V2h3.2c.2 2 1.6 3.6 3.5 3.9v.4Z"/></svg>
+        </span>
+        <span class="channel-copy">
+          <span class="channel-name">TikTok (@2_ss_1log)</span>
+          <span class="channel-id">숏폼 · 내일의 날씨</span>
+        </span>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </nav>
+  </section>
+  <section class="info-card" aria-labelledby="event-heading">
+    <div class="info-title" id="event-heading">🍗 틀리면 치킨 이벤트 안내</div>
+    <p>서울 기준 · 팔로워 대상 이벤트입니다.<br>세부 참여 조건과 당첨 안내는 각 채널 공지를 확인해주세요.</p>
+  </section>
+  <a class="footer-link" href="#contact" aria-label="협찬 및 제휴 문의 안내">
+    <span>✉ 협찬 · 제휴 문의</span>
+    <span class="coming">COMING SOON</span>
+  </a>
+  <div id="contact" class="footer">
+    <strong>날씨박사 이박사</strong><br>
+    TOMORROW WEATHER REPORT
+    <div class="coordinates">
+      WEATHER DATABASE · SEOUL · KOREA<br>
+      © 2026 WEATHER DR. LEE
+    </div>
+  </div>
+</main>
+</body>
+</html>
